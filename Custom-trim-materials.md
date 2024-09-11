@@ -2,6 +2,8 @@
 
 With a config edit and resource pack combination, you can make tools trimmable with custom trim materials. In this example, we'll make tools trimmable with Biomes O Plenty's rose quartz material.
 
+A template config file and resource pack for this guide are available [here](https://github.com/Apollounknowndev/trimmable-tools/blob/main/samples/custom_trim_material/).
+
 ## 1: Config edits
 
 The client needs to know what trim materials exist in order to provide model files for them. Open `trimmable_tools.json` and add the custom trim material(s) to the `materials` list.
@@ -26,8 +28,6 @@ The client needs to know what trim materials exist in order to provide model fil
 ```
 
 ## 2: Atlas Additions
-
-> A template resource pack for this step is available [here](https://github.com/Apollounknowndev/trimmable-tools/blob/main/samples/custom_trim_material/).
 
 The game now creates the model files for the rose quartz trimmed tools. Now, we have to add the textures. In a resource pack, create a file at `assets/minecraft/atlases/blocks.json` and import the contents of [this file](https://github.com/Apollounknowndev/trimmable-tools/blob/main/samples/custom_trim_material/assets/minecraft/atlases/blocks.json).
 
