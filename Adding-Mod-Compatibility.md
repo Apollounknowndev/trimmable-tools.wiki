@@ -37,3 +37,5 @@ The file may look something like this:
   - `id`: The material id.
   - `overrides`: An optional map of override ids to the item models it applies to.
   - `required_mod`: The optional required mod needed for this entry to be loaded.
+
+I would **highly** recommend going to the [Misode generator](https://lithostitched.vercel.app/trimmable_tools/trimmable-tools/) for this. It has multiple presets of how to add custom material, pattern, tool type, and tool tier support.
