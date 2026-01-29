@@ -28,3 +28,12 @@ The file may look something like this:
   ]
 }
 ```
+
+- `tool_types`: An optional map of tool type ids to the item models it applies to.
+- `patterns`: A list of patterns. Patterns can either be a string for the pattern id or an object with the following fields:
+  - `id`: The pattern id.
+  - `required_mod`: The optional required mod needed for this entry to be loaded.
+- `materials`: A list of materials. Materials can either be a string for the material id or an object with the following fields:
+  - `id`: The material id.
+  - `overrides`: An optional map of override ids to the item models it applies to.
+  - `required_mod`: The optional required mod needed for this entry to be loaded.
